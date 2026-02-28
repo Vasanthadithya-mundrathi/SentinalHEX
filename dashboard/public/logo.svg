@@ -1,0 +1,11 @@
+<svg width="120" height="120" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glowing Hexagon Base -->
+  <path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" stroke="#00e5ff" stroke-width="4" fill="rgba(0, 229, 255, 0.1)"/>
+  <path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" stroke="#00e5ff" stroke-width="8" filter="blur(8px)" opacity="0.6"/>
+  <!-- Inner Shield -->
+  <path d="M50 25 L70 38 L70 65 C70 75 55 82 50 85 C45 82 30 75 30 65 L30 38 Z" fill="#ff2a5f" stroke="#ff2a5f" stroke-width="2"/>
+  <path d="M50 25 L70 38 L70 65 C70 75 55 82 50 85 C45 82 30 75 30 65 L30 38 Z" stroke="#ff2a5f" stroke-width="6" filter="blur(6px)" opacity="0.8"/>
+  <!-- AI Core Dot -->
+  <circle cx="50" cy="50" r="6" fill="#00ffa6" filter="blur(2px)"/>
+  <circle cx="50" cy="50" r="3" fill="#ffffff"/>
+</svg>

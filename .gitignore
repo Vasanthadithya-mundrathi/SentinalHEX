@@ -1,0 +1,12 @@
+node_modules/
+.env
+api/.env
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+.npm
+ai-engine/venv/
+api/node_modules/
+dashboard/node_modules/
